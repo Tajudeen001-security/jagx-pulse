@@ -1,7 +1,7 @@
 {
-  "edition": 21,
-  "updated": "2026-11-28T22:10:00+01:00",
-  "updatedLabel": "28 Nov 2026 · 22:10 WAT",
+  "edition": 22,
+  "updated": "2026-11-29T04:09:29+01:00",
+  "updatedLabel": "29 Nov 2026 · 04:09 WAT",
   "refreshSchedule": "Daily rolling editions · New stories are added without removing the archive",
   "stories": [
     {
@@ -6621,6 +6621,149 @@
       "added": "2026-11-28T22:10:00+01:00",
       "tweetId": "2126800163393950103",
       "postedToX": true
+    },
+    {
+      "slug": "myanmar-airstrikes-wedding-venue-30-killed",
+      "section": "world",
+      "title": "Myanmar airstrikes kill at least 30, including at a wedding venue",
+      "summary": "Myanmar military airstrikes killed at least 30 people on Saturday, including around 20 at a wedding venue in Moe Bye in southern Shan state, witnesses and rescue officials said. Separate strikes hit a market and residential areas in Mrauk-U in western Rakhine state, where a rescue group leader said nine died. The bombings came a week after the International Court of Justice found Myanmar had committed genocide against the Rohingya.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks",
+      "published": "2026-11-28T18:30:00+00:00",
+      "image": "images/myanmar-airstrikes-wedding-venue-30-killed.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "taiwan-local-elections-dpp-flips-six-seats",
+      "section": "world",
+      "title": "Taiwan's DPP doubles local seats as KMT holds Taipei",
+      "summary": "Taiwan's ruling Democratic Progressive Party doubled the cities and counties it controls from five to 10 in Saturday's local elections, while the opposition Kuomintang fell from 14 to 11. The KMT held the capital Taipei, where mayor Chiang Wan-an was re-elected, but the DPP took Taichung after eight years of KMT rule. Attention now turns to the presidential and legislative elections expected in early 2028.",
+      "source": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/video/004357650",
+      "published": "2026-11-28T17:41:00+00:00",
+      "image": "images/taiwan-local-elections-dpp-flips-six-seats.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "johannesburg-mashaba-elected-mayor-anc-coalition",
+      "section": "africa",
+      "title": "Herman Mashaba returns as Johannesburg mayor in ANC-backed coalition",
+      "summary": "ActionSA leader Herman Mashaba was elected mayor of Johannesburg with 63 percent of the council vote, backed by the ANC, the Economic Freedom Fighters and Jacob Zuma's MK Party. The deal sidelines the Democratic Alliance, which won the most votes at 35 percent but whose candidate Helen Zille was passed over. Mashaba, 67, previously ran the city from 2016 to 2019 for the DA; Johannesburg has had seven mayors since the 2021 local elections.",
+      "source": "Africanews",
+      "url": "https://www.africanews.com/amp/2026/11/28/south-africa-new-johannesburg-mayor-elected-in-power-sharing-deal-with-anc",
+      "published": "2026-11-28T09:15:00+00:00",
+      "image": "images/johannesburg-mashaba-elected-mayor-anc-coalition.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "sudan-rsf-drone-strikes-damazin-19-killed",
+      "section": "africa",
+      "title": "RSF drone strikes kill 19 civilians in Sudan's Blue Nile state",
+      "summary": "Drone strikes by Sudan's paramilitary Rapid Support Forces killed 19 civilians in three residential neighbourhoods of Damazin, the capital of Blue Nile state, according to the rights group Emergency Lawyers. Six women were among the dead and 15 others were wounded, all from three families. Drones have become a main weapon for both sides; the UN human rights office says drone strikes killed more than 1,630 civilians in Sudan between January and October 2026.",
+      "source": "Al Jazeera",
+      "url": "https://www.yahoo.com/news/world/articles/overnight-rsf-drone-attacks-kill-115815865.html",
+      "published": "2026-11-25T08:40:00+00:00",
+      "image": "images/sudan-rsf-drone-strikes-damazin-19-killed.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "tinubu-eastern-gas-pipeline-rail-line-enugu-rally",
+      "section": "nigeria",
+      "title": "Tinubu says eastern gas pipeline and rail line approved at Enugu rally",
+      "summary": "President Bola Tinubu told an APC South-East campaign rally at Michael Okpara Square in Enugu that the Eastern Gas Pipeline and an Eastern Nigeria rail line have been approved. He said he is working with Enugu Governor Peter Mbah on the pipeline and promised improved electricity, with the rail line connecting the east, south and north. The proposed 400-kilometre pipeline would run from the ANOH gas plant in Imo through Abia, Anambra, Ebonyi, Enugu and Imo.",
+      "source": "Peoples Gazette",
+      "url": "https://gazettengr.com/tinubu-promises-eastern-gas-pipeline-nationwide-railway-network-at-enugu-apc-rally",
+      "published": "2026-11-28T16:20:00+00:00",
+      "image": "images/tinubu-eastern-gas-pipeline-rail-line-enugu-rally.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "black-friday-online-spending-record-13-billion",
+      "section": "business",
+      "title": "US online spending hits record $13.1bn on Black Friday",
+      "summary": "US shoppers spent a record $13.1 billion online on Black Friday, up 11.1 percent on last year and above Adobe Analytics' earlier forecast of $12.9 billion. Electronics and gaming were the standout categories, with shoppers also stocking up on household and personal care essentials. Adobe forecasts Cyber Monday at $15.1 billion, which would be the first single day to top $15 billion online.",
+      "source": "Reuters / Adobe Analytics",
+      "url": "https://ground.news/article/us-black-friday-online-sales-to-cross-13-billion-adobe-says_ece591",
+      "published": "2026-11-28T14:00:00+00:00",
+      "image": "images/black-friday-online-spending-record-13-billion.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "georgia-63-0-georgia-tech-lopsided-rivalry-win",
+      "section": "sports",
+      "title": "No. 1 Georgia rout Georgia Tech 63-0 in most lopsided win in rivalry history",
+      "summary": "Gunner Stockton threw four touchdown passes and ran for another as top-ranked Georgia scored on its first four possessions to beat Georgia Tech 63-0 at Sanford Stadium. It was the most lopsided result in the 118-game series and Georgia's record ninth straight win over Tech, with the Bulldogs holding a 600-162 advantage in total yards. Georgia (11-1) now faces No. 5 Texas in the SEC championship game in Atlanta.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/recap/_/gameId/401856760",
+      "published": "2026-11-28T23:30:00+00:00",
+      "image": "images/georgia-63-0-georgia-tech-lopsided-rivalry-win.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "notre-dame-52-17-syracuse-walton-kickoff-return",
+      "section": "sports",
+      "title": "Notre Dame close regular season with 52-17 win at Syracuse",
+      "summary": "Notre Dame beat Syracuse 52-17 at the JMA Wireless Dome, finishing the regular season 11-1. Jonaz Walton returned a kickoff 100 yards for a touchdown early in the third quarter and CJ Carr added a 13-yard scoring run as the Irish pulled away after leading 21-7 in the first quarter. Syracuse finished 5-7 and missed the six-win mark for bowl eligibility.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/game?gameId=401858314",
+      "published": "2026-11-28T22:00:00+00:00",
+      "image": "images/notre-dame-52-17-syracuse-walton-kickoff-return.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "manchester-united-0-4-brentford-pochettino-crisis",
+      "section": "sports",
+      "title": "Manchester United thrashed 4-0 at home by Brentford as crisis deepens",
+      "summary": "Callum Wilson scored twice as Brentford won 4-0 at Old Trafford, handing Mauricio Pochettino back-to-back 4-0 league defeats in his first two Premier League games in charge after last week's loss at Liverpool. Kristoffer Ajer and Kevin Schade completed the rout. United end the weekend still in the relegation zone, without a win in 10 games, and fans jeered and left early.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.com/sport/football/videos/ckj05yl2lzgmo",
+      "published": "2026-11-28T17:00:00+00:00",
+      "image": "images/manchester-united-0-4-brentford-pochettino-crisis.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "focker-in-law-40-million-thanksgiving-opening",
+      "section": "entertainment",
+      "title": "Focker in Law tracks toward $40m Thanksgiving opening behind Hunger Games",
+      "summary": "Focker in Law, the fourth Meet the Parents film pairing Ariana Grande with Ben Stiller and Robert De Niro, is heading for roughly $40 million domestically over the five-day Thanksgiving period. It collected $7.7 million on Thanksgiving Day and an estimated $10.5 million on Friday, putting it second behind The Hunger Games: Sunrise on the Reaping. The comedy carries a 32 percent Rotten Tomatoes score against a reported $90 million budget.",
+      "source": "Variety / The Wrap",
+      "url": "https://fox8.com/news/hunger-games-sunrise-on-the-reaping-focker-in-law-generating-millions-at-box-office-over-crucial-movie-release-period",
+      "published": "2026-11-28T18:00:00+00:00",
+      "image": "images/focker-in-law-40-million-thanksgiving-opening.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "sleeping-nine-hours-after-50-working-life-expectancy",
+      "section": "health",
+      "title": "Sleeping nine hours a night after 50 linked to earlier exit from work",
+      "summary": "A study in Occupational and Environmental Medicine tracking Finnish public-sector workers and a second cohort found that adults over 50 who regularly slept nine or more hours left the workforce about nine months earlier than average, and over 30 months sooner in one group. Poor sleep quality was also associated with shorter working life expectancy. The research is observational, so it cannot show that sleep patterns cause the difference.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
+      "published": "2026-11-27T20:36:00+00:00",
+      "image": "images/sleeping-nine-hours-after-50-working-life-expectancy.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "ahr-protein-brake-nerve-regeneration",
+      "section": "science",
+      "title": "A single protein acts as a brake on nerve repair, study finds",
+      "summary": "Scientists have identified a protein that restrains the nervous system's ability to regrow damaged connections, according to research reported by ScienceDaily. Blocking the factor, part of the aryl hydrocarbon receptor pathway, improved regrowth of axons in laboratory work. The finding points to a possible target for treating spinal cord and peripheral nerve injuries, though it has not yet been tested in patients.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+      "published": "2026-11-28T05:58:00+00:00",
+      "image": "images/ahr-protein-brake-nerve-regeneration.webp",
+      "added": "2026-11-29T04:09:29+01:00"
+    },
+    {
+      "slug": "openai-countersues-apple-trade-secrets-suppliers",
+      "section": "tech",
+      "title": "OpenAI countersues Apple over trade secrets and supplier pressure",
+      "summary": "OpenAI filed counterclaims in California federal court accusing Apple of stealing its trade secrets and discouraging shared hardware suppliers from working with it. The filing says Apple gained confidential information about an unreleased OpenAI device by rehiring a former employee who had spent six months at the company, and that 400 people have left Apple for OpenAI. Apple denies the allegations; the case began with Apple's July suit against OpenAI and two former employees.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
+      "published": "2026-11-27T18:56:00+00:00",
+      "image": "images/openai-countersues-apple-trade-secrets-suppliers.webp",
+      "added": "2026-11-29T04:09:29+01:00"
     }
   ]
 }
