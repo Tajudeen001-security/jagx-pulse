@@ -103,7 +103,9 @@ def x_caption(story):
 
     # Fixed cost: headline + blank lines + section line + URL weight.
     fixed = len(headline) + len(f"\n\n{section} · JagX Pulse\n") + X_URL_WEIGHT
-    room = X_LIMIT - fixed
+    # The summary sits between two "\n\n" joins, so it costs 2 chars of
+    # padding beyond what `fixed` already counts. Budget for it up front.
+    room = X_LIMIT - fixed - 2
 
     if room <= 0:
         # Headline alone is too long: trim it at a word boundary.
@@ -120,7 +122,26 @@ def x_caption(story):
         parts.append(summary)
     parts.append(f"{section} · JagX Pulse")
     body = "\n\n".join(parts)
-    return f"{body}\n{url}"
+    text = f"{body}\n{url}"
+
+    # X's counter has behaved inconsistently for this account: some editions
+    # accepted the 23-char link weight, others rejected a post that was 270
+    # weighted but 313 raw. Satisfy BOTH budgets so neither reading can fail.
+    while summary and len(text) > 275:
+        cut = summary.rsplit(" ", 1)[0].rstrip(" ,.;:")
+        if not cut or cut == summary:
+            break
+        summary = cut + "…"
+        body = "\n\n".join([headline, summary, f"{section} · JagX Pulse"])
+        text = f"{body}\n{url}"
+    if len(text) > 280:
+        # Headline plus URL alone still too long: trim the headline.
+        spare = len(text) - 280
+        headline = headline[: max(1, len(headline) - spare - 1)].rsplit(" ", 1)[0]
+        headline = headline.rstrip(" ,.;:") + "…"
+        body = "\n\n".join([headline, f"{section} · JagX Pulse"])
+        text = f"{body}\n{url}"
+    return text
 
 
 def x_weighted_len(text):
