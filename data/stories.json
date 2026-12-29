@@ -1,7 +1,7 @@
 {
-  "edition": 23,
-  "updated": "2026-12-05T23:06:19+01:00",
-  "updatedLabel": "5 Dec 2026 · 23:06 WAT",
+  "edition": 24,
+  "updated": "2026-12-29T15:37:38+01:00",
+  "updatedLabel": "29 Dec 2026 · 15:37 WAT",
   "refreshSchedule": "Daily rolling editions · New stories are added without removing the archive",
   "stories": [
     {
@@ -6958,6 +6958,150 @@
       "added": "2026-12-05T23:06:19+01:00",
       "tweetId": "2129411706795233658",
       "postedToX": true
+    },
+    {
+      "slug": "serbia-prva-iskra-explosives-blast-11-killed",
+      "section": "world",
+      "sectionLabel": "World",
+      "title": "Blasts at Serbian explosives factory kill 11 and injure more than 1,700",
+      "summary": "A series of explosions tore through the Prva Iskra explosives plant in Baric, about 30km south-west of Belgrade, shortly after 3am on Saturday, levelling the factory and damaging homes across the town. Serbia's interior ministry put the death toll at 11, including a firefighter, and the government said 1,772 people sought medical treatment. Prosecutors opened a probe and the defence minister said sabotage could not be ruled out; the government declared three days of national mourning and ordered the evacuation of around 6,000 residents.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6vg2xje8mz2o",
+      "published": "2026-12-12T15:45:00+00:00",
+      "image": "images/serbia-prva-iskra-explosives-blast-11-killed.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "puigdemont-returns-catalonia-after-nine-years-exile",
+      "section": "world",
+      "sectionLabel": "World",
+      "title": "Puigdemont returns to Catalonia after nine years in exile and renews independence call",
+      "summary": "The former Catalan president Carles Puigdemont landed in Barcelona on a chartered flight from Brussels on Saturday, ending nine years of self-imposed exile in Belgium after Spain's Supreme Court granted him amnesty. Hours later he addressed the regional parliament and called for a separate homeland, saying the formula for independence exists and must be put back into action. He told reporters the flight took an hour and a half but the journey took nine years.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cjr4g9q5k1eko",
+      "published": "2026-12-12T12:00:00+00:00",
+      "image": "images/puigdemont-returns-catalonia-after-nine-years-exile.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "tens-of-thousands-rally-against-afd-across-germany",
+      "section": "world",
+      "sectionLabel": "World",
+      "title": "Tens of thousands rally against the AfD across Germany",
+      "summary": "Demonstrations were held in more than 40 German cities on Saturday after the far-right Alternative for Germany took control of a state government for the first time since the Nazi era. Police said more than 20,000 people protested in Hamburg and 8,000 in Berlin, with large rallies also in Munich, Duesseldorf and Leipzig; organisers Campact put the nationwide turnout at about 130,000. The trigger was the election of AfD state leader Ulrich Siegmund as premier of Saxony-Anhalt on Tuesday.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
+      "published": "2026-12-12T14:00:00+00:00",
+      "image": "images/tens-of-thousands-rally-against-afd-across-germany.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "south-africa-urges-g20-challenge-miami-exclusion",
+      "section": "africa",
+      "sectionLabel": "Africa",
+      "title": "South Africa urges G20 members to challenge its exclusion from the Miami summit",
+      "summary": "Foreign Minister Ronald Lamola said on Friday that countries attending the G20 leaders' summit in Florida on 14 and 15 December should contest South Africa's exclusion, questioning whether the meeting could be properly constituted without one of the bloc's founding members. The Trump administration barred President Cyril Ramaphosa and other South African officials from the summit. Lamola said Pretoria would make no submissions because it had not been invited, while describing the United States as an important strategic partner.",
+      "source": "AP",
+      "url": "https://apnews.com/article/south-africa-us-g20-florida-1e85ef3f087556f665283860eb938e9e",
+      "published": "2026-12-11T16:00:00+00:00",
+      "image": "images/south-africa-urges-g20-challenge-miami-exclusion.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "apc-meets-inec-deadline-upload-party-agents-2027",
+      "section": "nigeria",
+      "sectionLabel": "Nigeria",
+      "title": "APC says it met INEC deadline to upload party agents for the 2027 elections",
+      "summary": "The All Progressives Congress said it completed the upload of its polling agents' details on the INEC portal ahead of the commission's 10 December deadline for the presidential and National Assembly elections of 16 January 2027. National Chairman Nentawe Yilwatda said in a statement on the party's X account on Friday that agents had been uploaded at polling unit, ward, local government, senatorial district, federal constituency, state and national level. He said the party's next priority is training and coordinating the agents.",
+      "source": "Punch",
+      "url": "https://punchng.com/2027-apc-meets-inec-deadline-for-upload-of-party-agents-nationwide",
+      "published": "2026-12-11T18:00:00+00:00",
+      "image": "images/apc-meets-inec-deadline-upload-party-agents-2027.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "ryanair-jet2-wizz-air-apexx-breach-575000-passengers",
+      "section": "business",
+      "sectionLabel": "Business",
+      "title": "Ryanair, Jet2 and Wizz Air breaches expose data on more than 575,000 passengers",
+      "summary": "Ryanair said about 500,000 of its passengers had names, contact details and booking references taken in a breach at its payment processor APEXX Global, and Jet2 put its own figure at about 75,000 customers, including 23 whose payment details were accessed. Ryanair said the intrusion happened inside APEXX's systems and did not affect its own IT systems, and that no payment data was involved for its customers. Wizz Air reported a separate incident in which unauthorised access to customer accounts exposed email addresses and password hashes.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/data-breach-hits-european-airlines-including-ryanair-and-wizz-air",
+      "published": "2026-12-11T20:00:00+00:00",
+      "image": "images/ryanair-jet2-wizz-air-apexx-breach-575000-passengers.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "openai-reportedly-sees-major-revenue-slowdown",
+      "section": "tech",
+      "sectionLabel": "Tech",
+      "title": "OpenAI reportedly missed most of its November revenue targets",
+      "summary": "The Wall Street Journal reported that OpenAI missed most of its internal revenue targets in November, with enterprise sales about 42% below target and growth slowing sharply from the summer and early autumn. TechCrunch, citing the report, said annualised revenue was near $50 billion and that spending by several large customers had fallen short. OpenAI has not confirmed the figures.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published": "2026-12-12T17:27:00+00:00",
+      "image": "images/openai-reportedly-sees-major-revenue-slowdown.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "anthony-joshua-beats-tyson-fury-majority-decision",
+      "section": "sports",
+      "sectionLabel": "Sports",
+      "title": "Anthony Joshua beats Tyson Fury by majority decision to win WBA heavyweight title",
+      "summary": "Anthony Joshua outboxed Tyson Fury over 12 rounds at Principality Stadium in Cardiff, winning a majority decision with two judges scoring it 116-112 and the third 114-114. The win makes Joshua a three-time heavyweight champion and gives him the vacant WBA super heavyweight title; he moves to 31-4 with 27 knockouts, while Fury falls to 36-3-1. The fight was shown on Netflix in front of a sold-out crowd of about 74,000.",
+      "source": "MMA Junkie",
+      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/11/anthony-joshua-wins-majority-decision-tyson-fury-lackluster-fight/93201157007",
+      "published": "2026-12-12T01:00:00+00:00",
+      "image": "images/anthony-joshua-beats-tyson-fury-majority-decision.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "man-city-3-3-chelsea-premier-league",
+      "section": "sports",
+      "sectionLabel": "Sports",
+      "title": "Manchester City and Chelsea share six goals in a 3-3 draw at the Etihad",
+      "summary": "Chelsea led through Levi Colwill, City turned it around with Erling Haaland and a second goal, and Morgan Rogers and Cole Palmer put Chelsea back in front before Colwill's 84th-minute own goal made it 3-3. The draw leaves City with one win in eight league games and further behind leaders Arsenal. It was the first time Chelsea failed to win a league game in which they led twice since April 2024.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/amp/sports/liveblog/2026/12/12/manchester-city-vs-chelsea-live-premier-league",
+      "published": "2026-12-12T19:35:00+00:00",
+      "image": "images/man-city-3-3-chelsea-premier-league.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "gotye-sues-doechii-10m-anxiety-sample",
+      "section": "entertainment",
+      "sectionLabel": "Entertainment",
+      "title": "Gotye sues Doechii for $10m over the sample behind 'Anxiety'",
+      "summary": "Gotye, whose real name is Wouter De Backer, sued Doechii and her labels Universal Music Group, Capitol Records and Top Dawg Entertainment in federal court in California on Friday, alleging that the sample of his 2011 hit 'Somebody That I Used to Know' was never properly cleared. The suit seeks at least $10 million and says he has not received a single dollar from 'Anxiety', which uses his instrumental as its foundation. Doechii thanked Gotye for clearing the sample in her Grammy acceptance speech in February.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/music/gotye-sues-doechii-hasnt-paid-sample-anxiety-rcna614257",
+      "published": "2026-12-11T22:00:00+00:00",
+      "image": "images/gotye-sues-doechii-10m-anxiety-sample.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "who-wash-improvements-saved-3-8-million-lives",
+      "section": "health",
+      "sectionLabel": "Health",
+      "title": "WHO says water and sanitation gains have saved 3.8 million lives since 2000",
+      "summary": "A new World Health Organization report estimates that improvements in water, sanitation and hygiene saved 3.8 million lives globally between 2000 and 2023, including 285,000 in 2023 alone, and that deaths from unsafe WASH nearly halved over the period. Around 1.2 million people still died from unsafe water and sanitation in 2023, about half of them in fragile settings, and children under five accounted for a third of those deaths. WHO Director-General Tedros Adhanom Ghebreyesus said progress came from investment and political choices, not chance, and warned that it is slowing.",
+      "source": "WHO",
+      "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+      "published": "2026-12-08T10:00:00+00:00",
+      "image": "images/who-wash-improvements-saved-3-8-million-lives.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
+    },
+    {
+      "slug": "cardiff-university-tower-of-london-skeletons",
+      "section": "science",
+      "sectionLabel": "Science",
+      "title": "Cardiff University team analyses skeletons unearthed at the Tower of London",
+      "summary": "Researchers from Cardiff University, working with Historic Royal Palaces and Historic England, are analysing more than 20 sets of remains found during a dig beside the Chapel Royal of St Peter ad Vincula at the Tower of London. The burials span roughly 600 years, from the 11th century to the 17th, and include a 14th-century group that may be a mass grave linked to the Black Death. The team is using isotope analysis of tooth fragments to study diet, health and mobility, and plans ancient DNA testing.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm752x02zy57o",
+      "published": "2026-12-11T09:00:00+00:00",
+      "image": "images/cardiff-university-tower-of-london-skeletons.jpg",
+      "added": "2026-12-29T15:37:38+01:00"
     }
   ]
 }
